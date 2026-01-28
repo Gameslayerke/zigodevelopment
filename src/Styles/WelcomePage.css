@@ -1,0 +1,86 @@
+/* =========================
+   Custom Font
+   ========================= */
+@font-face {
+  font-family: "Dit Magi";
+  src: url("../fonts/Dit-Magi-Demo-BF66c2bf0ae15dd.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* =========================
+   Welcome Page Container
+   ========================= */
+.welcome-container {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100vw;
+
+  background-image: url("../../src/assets/WhatsApp\ Image\ 2026-01-24\ at\ 03.32.29.jpeg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  padding: env(safe-area-inset-top)
+           env(safe-area-inset-right)
+           env(safe-area-inset-bottom)
+           env(safe-area-inset-left);
+
+  font-family: "Dit Magi", serif;
+}
+
+/* =========================
+   Optional Text Styles
+   ========================= */
+.welcome-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 70px;
+}
+
+.welcome-subtitle {
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  opacity: 0.9;
+}
+
+/* =========================
+   Continue Button
+   ========================= */
+.continue-button {
+  margin-top: 450px;
+  padding: 12px 30px;
+  width: min(300px, 90%);
+  font-size: 1.2rem;
+  font-weight: 600;
+  font-family: "Dit Magi", serif;
+
+  color: #ffffff;
+  background-color: #0b0101;
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.continue-button:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   Mobile Image Fix
+   ========================= */
+@media (max-width: 768px) {
+  .welcome-container {
+    background-size: contain;
+    background-position: center;
+    background-color: #ffffff; /* 👈 white fill instead of black */
+  }
+}
